@@ -1,0 +1,8 @@
+{
+  "appId": "com.a7gezly.app",
+  "appName": "E7gezly",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

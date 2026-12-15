@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <title>E7gezly</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="topbar">
+      <button id="btnMenu" class="icon-btn" aria-label="Menu">
+        <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="16" y2="18"/></svg>
+      </button>
+      <div class="brand-title" id="topTitle"></div>
+      <div style="display:flex;gap:6px">
+        <button id="btnCompareTop" class="icon-btn" style="display:none;font-size:13px;font-weight:800;width:auto;padding:0 10px" aria-label="Compare"></button>
+        <button id="btnRefresh" class="icon-btn" aria-label="Refresh">
+          <svg viewBox="0 0 24 24" width="19" height="19" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="screenContainer" class="screens"></main>
+    <nav class="bottom-nav" id="bottomNav"></nav>
+
+    <div id="drawerBackdrop" class="drawer-backdrop"></div>
+    <aside id="drawer" class="drawer" aria-hidden="true">
+      <div class="drawer-head">
+        <div class="drawer-logo">E7</div>
+        <div>
+          <div class="drawer-brand" id="drawerBrand"></div>
+          <div class="drawer-sub" id="drawerSub"></div>
+        </div>
+      </div>
+      <div class="drawer-links" id="drawerLinks"></div>
+      <div class="drawer-section">
+        <div class="drawer-label" id="lblQuickLang"></div>
+        <div class="lang-grid" id="drawerLangGrid"></div>
+      </div>
+    </aside>
+
+    <div id="sheetBackdrop" class="sheet-backdrop"></div>
+    <div id="sheetModal" class="sheet" aria-hidden="true">
+      <div class="sheet-handle"></div>
+      <div class="sheet-head">
+        <h3 id="sheetTitle"></h3>
+        <button id="btnCloseSheet" class="icon-btn">&times;</button>
+      </div>
+      <div id="sheetBody" class="sheet-body"></div>
+    </div>
+
+    <div id="toast" class="toast"></div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
